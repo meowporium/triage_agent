@@ -1,0 +1,94 @@
+ticket_id,domain,request_type,product_area,decision,confidence,source_docs,response
+T001,hackerrank,login,auth,reply,0.9315,account_access.txt; assessments.txt; plagiarism_policy.txt,"HackerRank Support — Thank you for reaching out. Here's how to resolve your login issue:
+
+HackerRank Account Access & Login Issues
+If you cannot log in to your HackerRank account, follow these steps:
+1.
+
+Additional information:
+• - HackerRank support cannot extend test timers; only the recruiter/company can do so.
+• - HackerRank does NOT directly disqualify or penalize candidates — this is the hiring company's decision.
+
+[Sources: account_access.txt, assessments.txt, plagiarism_policy.txt]"
+T002,visa,refund,visa_cards,reply,0.8044,card_issues.txt; payments_international.txt; fraud_disputes.txt,"Visa Support — Thank you for contacting us about your refund request. Here's our policy:
+
+Visa Card Issues — Declined Transactions & Blocked Cards
+Why Your Card May Be Declined:
+1.
+
+Additional information:
+• Visa International Payments & Foreign Transactions
+
+Using Visa Abroad:
+- Visa is accepted at over 80 million merchant locations in 200+ countries.
+• Card Skimming / Data Breach:
+- If you suspect your card data was compromised at a merchant or ATM, report to your bank.
+
+[Sources: card_issues.txt, payments_international.txt, fraud_disputes.txt]"
+T003,anthropic,bug_report,claude_api,reply,0.7611,api_access.txt; billing_usage.txt; plagiarism_policy.txt,"Anthropic Claude Support — We're sorry to hear you're experiencing a technical issue. Here's what we recommend:
+
+- If you hit a rate limit, the API returns HTTP 429.
+
+Additional information:
+• - When the cap is reached, API calls return HTTP 429 with a billing error.
+• - Submitting solutions that match known open-source solutions for the same problem.
+
+[Sources: api_access.txt, billing_usage.txt, plagiarism_policy.txt]"
+T004,visa,fraud,security,escalate,0.9727,fraud_disputes.txt; card_issues.txt; chargeback_refunds.txt,"Thank you for contacting Visa Support. Your request involves a sensitive matter that requires immediate attention from a specialist. Please contact your issuing bank directly using the number on the back of your card for the fastest resolution. For Visa Global Assistance, call +1-800-847-2911 (available 24/7)."
+T005,hackerrank,assessment_issue,coding_tests,reply,0.9682,assessments.txt; plagiarism_policy.txt; account_access.txt,"HackerRank Support — Thank you for reaching out about your assessment. Here's some guidance:
+
+- HackerRank support cannot extend test timers; only the recruiter/company can do so.
+
+Additional information:
+• - HackerRank does NOT directly disqualify or penalize candidates — this is the hiring company's decision.
+• Two-Factor Authentication (2FA): If you lost access to your 2FA device, go to Settings > Security > Disable 2FA and follow the verification steps.
+
+[Sources: assessments.txt, plagiarism_policy.txt, account_access.txt]"
+T006,hackerrank,refund,subscriptions,reply,0.8678,billing_subscriptions.txt; plagiarism_policy.txt; chargeback_refunds.txt,"HackerRank Support — Thank you for contacting us about your refund request. Here's our policy:
+
+HackerRank Billing & Subscription Plans
+HackerRank for Developers (Free Plan):
+- Access to practice problems, contests, and leaderboards at no cost.
+
+Additional information:
+• Appealing a Plagiarism Decision:
+- Appeals must be directed to the hiring company, not HackerRank.
+• Visa Chargebacks & Refunds
+
+Requesting a Refund from a Merchant:
+- First attempt to resolve directly with the merchant (refund policies vary).
+
+[Sources: billing_subscriptions.txt, plagiarism_policy.txt, chargeback_refunds.txt]"
+T007,anthropic,account_access,auth,reply,0.945,enterprise_support.txt; models_capabilities.txt; api_access.txt,"Anthropic Claude Support — Thank you for reaching out. Here's how to resolve your account access issue:
+
+Setting Up Enterprise:
+- Contact sales@anthropic.com or book a demo at https://www.anthropic.com/enterprise.
+
+Additional information:
+• Tool Use / Function Calling:
+- Claude supports tool use (function calling) to connect to external APIs or databases.
+• - To increase rate limits, upgrade your plan or contact sales@anthropic.com for Enterprise.
+
+[Sources: enterprise_support.txt, models_capabilities.txt, api_access.txt]"
+T008,visa,fraud,security,escalate,0.9165,fraud_disputes.txt; account_services.txt; card_issues.txt,"Thank you for contacting Visa Support. Your request involves a sensitive matter that requires immediate attention from a specialist. Please contact your issuing bank directly using the number on the back of your card for the fastest resolution. For Visa Global Assistance, call +1-800-847-2911 (available 24/7)."
+T009,anthropic,policy_question,claude_api,reply,0.9095,safety_policy.txt; interview_platform.txt; billing_usage.txt,"Anthropic Claude Support — Thank you for your question about our policies. Here's what our documentation says:
+
+rs can adjust certain safety thresholds through System Prompts within policy limits.
+
+Additional information:
+• - Recordings are stored for 90 days and can be downloaded by the interviewer.
+• Anthropic Claude API — Billing & Usage
+
+How Billing Works:
+- Claude API is billed per token (input tokens + output tokens).
+
+[Sources: safety_policy.txt, interview_platform.txt, billing_usage.txt]"
+T010,hackerrank,assessment_issue,coding_tests,reply,0.9771,assessments.txt; plagiarism_policy.txt; card_issues.txt,"HackerRank Support — Thank you for reaching out about your assessment. Here's some guidance:
+
+- Ensure your face is clearly visible and well-lit during the entire session.
+
+Additional information:
+• - HackerRank does NOT directly disqualify or penalize candidates — this is the hiring company's decision.
+• The billing address entered online does not match your bank's records (AVS mismatch).
+
+[Sources: assessments.txt, plagiarism_policy.txt, card_issues.txt]"

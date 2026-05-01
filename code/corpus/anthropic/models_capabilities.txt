@@ -1,0 +1,31 @@
+Anthropic Claude Models — Overview & Capabilities
+
+Available Models (as of 2025):
+- claude-haiku-4-5: Fastest and most affordable. Best for simple classification, data extraction, lightweight tasks.
+- claude-sonnet-4-6: Balanced speed and intelligence. Best for most production workloads.
+- claude-opus-4-6: Most intelligent. Best for complex reasoning, research, and long-context tasks.
+
+Context Window:
+- All current Claude models support up to 200,000 tokens of context.
+- This allows processing of very long documents, entire codebases, or multi-turn conversations.
+
+Multimodal Support:
+- Claude can process images (JPEG, PNG, GIF, WebP) alongside text.
+- Pass images as base64-encoded data in the messages array.
+- PDFs can also be passed as document blocks.
+
+Streaming:
+- Use stream=True in API requests to receive responses as server-sent events.
+- Reduces time-to-first-token for user-facing applications.
+
+Tool Use / Function Calling:
+- Claude supports tool use (function calling) to connect to external APIs or databases.
+- Define tools in the tools parameter with name, description, and input_schema.
+
+System Prompts:
+- Use the system parameter to give Claude a persona, instructions, or constraints.
+- System prompts do not count toward the conversation turn limit.
+
+Safety & Refusals:
+- Claude is trained with Constitutional AI and RLHF to refuse harmful requests.
+- If Claude refuses a request, review Anthropic's usage policy at https://www.anthropic.com/usage-policy

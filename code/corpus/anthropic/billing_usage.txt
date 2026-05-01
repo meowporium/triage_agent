@@ -1,0 +1,32 @@
+Anthropic Claude API — Billing & Usage
+
+How Billing Works:
+- Claude API is billed per token (input tokens + output tokens).
+- Pricing varies by model: Haiku < Sonnet < Opus.
+- Usage is measured in millions of tokens (MTok).
+- Billing is postpaid — you are charged at the end of the billing cycle.
+
+Viewing Usage:
+- Log in to https://console.anthropic.com and go to Usage.
+- Filter by date range, API key, or model to inspect costs.
+
+Setting Spend Limits:
+- Go to Settings > Billing > Spend Limits.
+- Set a monthly maximum spend cap to prevent unexpected charges.
+- When the cap is reached, API calls return HTTP 429 with a billing error.
+
+Payment Methods:
+- Credit cards are accepted (Visa, Mastercard, Amex).
+- Enterprise customers can arrange wire transfer / PO-based billing.
+
+Invoices and Receipts:
+- Invoices are automatically emailed to the billing email address.
+- Download past invoices from Settings > Billing > Invoice History.
+
+Refund Policy:
+- Anthropic generally does not issue refunds for API usage.
+- If you believe there is a billing error (e.g., tokens billed that were not consumed), contact support@anthropic.com with your usage report.
+
+Free Credits:
+- New accounts may receive promotional credits.
+- Credits expire as specified in the promotion terms and are non-transferable.

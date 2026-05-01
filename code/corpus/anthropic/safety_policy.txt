@@ -1,0 +1,29 @@
+Anthropic Claude — Safety, Usage Policy & Content Guidelines
+
+Acceptable Use:
+- Claude is designed to be helpful, harmless, and honest.
+- Permitted uses include: coding assistance, writing, analysis, research, customer service automation.
+
+Prohibited Uses:
+- Generating content that sexualizes minors.
+- Creating malware, cyberweapons, or instructions for mass-harm weapons.
+- Coordinating disinformation campaigns.
+- Violating individual privacy through unlawful surveillance.
+- Any use that violates applicable laws.
+
+Content Filters:
+- Claude includes built-in safety filters. These cannot be fully disabled via API.
+- Enterprise customers can adjust certain safety thresholds through System Prompts within policy limits.
+
+Reporting Violations:
+- To report misuse of Claude, email safety@anthropic.com.
+- Anthropic investigates reports and may suspend accounts found in violation.
+
+Data Privacy:
+- API inputs and outputs are not used to train Claude models by default.
+- Enterprise customers can sign a DPA (Data Processing Agreement).
+- Anthropic complies with GDPR, CCPA, and other applicable privacy regulations.
+
+Availability & Uptime:
+- Check https://status.anthropic.com for real-time API status.
+- Anthropic targets 99.9% uptime SLA for Enterprise customers.

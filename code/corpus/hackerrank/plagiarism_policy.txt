@@ -1,0 +1,21 @@
+HackerRank Plagiarism Detection Policy
+
+HackerRank uses automated plagiarism detection on all assessment submissions. The system compares code similarity across all candidates taking the same assessment globally.
+
+What Triggers a Flag:
+- High code similarity between two or more candidates.
+- Using code snippets copied from external sources during a timed test.
+- Submitting solutions that match known open-source solutions for the same problem.
+
+What Happens When Flagged:
+- The recruiter or hiring company is notified with a similarity report.
+- HackerRank does NOT directly disqualify or penalize candidates — this is the hiring company's decision.
+- Candidates are not notified by HackerRank when their submission is flagged.
+
+Appealing a Plagiarism Decision:
+- Appeals must be directed to the hiring company, not HackerRank.
+- If you believe there is a technical error in the detection system, contact HackerRank support with your submission ID.
+
+Practice Problems vs. Assessments:
+- Practice problem solutions are visible in editorial/discussion sections — these are for learning.
+- Do not use practice editorials during live timed assessments.

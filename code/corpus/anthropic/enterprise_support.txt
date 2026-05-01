@@ -1,0 +1,26 @@
+Anthropic Claude — Enterprise Features & Support
+
+Enterprise Plan Includes:
+- Custom rate limits tailored to workload.
+- Dedicated Slack or email support channel.
+- SLA with guaranteed response times.
+- SSO (Single Sign-On) integration.
+- Audit logs for compliance.
+- Priority access to new model releases.
+- Volume-based pricing discounts.
+
+Setting Up Enterprise:
+- Contact sales@anthropic.com or book a demo at https://www.anthropic.com/enterprise.
+- Enterprise onboarding typically takes 5-10 business days.
+
+Audit Logs:
+- Enterprise customers can export API call logs for compliance and security audits.
+- Logs include: timestamp, model, token counts, API key used (masked).
+
+SSO Setup:
+- Supported identity providers: Okta, Azure AD, Google Workspace.
+- Configuration guide available in the console under Settings > SSO.
+
+Data Residency:
+- US-based data processing by default.
+- EU data residency available for Enterprise customers — contact your account manager.

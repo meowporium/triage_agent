@@ -1,0 +1,207 @@
+================================================================================
+  MULTI-DOMAIN SUPPORT TRIAGE AGENT — SESSION LOG
+  Started: 2026-05-01 22:33:29
+================================================================================
+
+
+──────────────────────────────────────────────────────────────────────
+  TICKET: T001   [22:33:36]
+──────────────────────────────────────────────────────────────────────
+  Issue Text   : I cannot log into my HackerRank account. Password reset email never received.
+  Domain       : HACKERRANK  (score=0.199)
+  Request Type : login
+  Product Area : auth
+  Decision     : REPLY
+  Confidence   : 0.936
+
+  ► Domain Detection Reason:
+    Keyword='hackerrank'(0.07), Semantic='hackerrank'(0.15), Final='hackerrank'
+
+  ► Classification Reason:
+    ReqType: Hard-rule: login keywords | ProdArea: Keyword='security'(0.14), Semantic='auth'(0.35), Final='auth'
+
+  ► Escalation Reason:
+    Sufficient corpus evidence; within auto-reply confidence threshold
+
+  ► Retrieved Source Docs:
+    • [1.253] account_access.txt — Password Reset: Visit https://www.hackerrank.com/forgot_password and enter your registered email.…
+    • [0.281] assessments.txt — - HackerRank support cannot extend test timers; only the recruiter/company can do so.…
+    • [0.171] plagiarism_policy.txt — - HackerRank does NOT directly disqualify or penalize candidates — this is the hiring company's deci…
+
+  ► Generated Response:
+    HackerRank Support — Thank you for reaching out. Here's how to resolve your login issue:
+
+1. Passwor
+    d Reset 2. Account Locked 3. Password reset email never received
+
+[Sources: account_access.txt, asse
+    ssments.txt, plagiarism_policy.txt]
+
+
+──────────────────────────────────────────────────────────────────────
+  TICKET: T002   [22:33:36]
+──────────────────────────────────────────────────────────────────────
+  Issue Text   : My Visa card was stolen and someone made unauthorized transactions.
+  Domain       : VISA  (score=0.364)
+  Request Type : fraud
+  Product Area : security
+  Decision     : ESCALATE
+  Confidence   : 0.961
+
+  ► Domain Detection Reason:
+    Keyword='visa'(0.17), Semantic='visa'(0.41), Final='visa'
+
+  ► Classification Reason:
+    ReqType: Hard-rule: fraud keywords | ProdArea: Domain bias: visa+fraud
+
+  ► Escalation Reason:
+    Request type 'fraud' requires human review
+
+  ► Retrieved Source Docs:
+    • [1.208] fraud_disputes.txt — Visa Fraud & Unauthorized Transactions — Dispute Process
+
+Reporting Unauthorized Transactions:
+- Imm…
+    • [0.307] card_issues.txt — Visa Card Issues — Declined Transactions & Blocked Cards
+
+Why Your Card May Be Declined:
+1.…
+    • [0.276] payments_international.txt — Foreign Transaction Fees:
+- Visa charges a 1% currency conversion fee on international transactions.…
+
+  ► Generated Response:
+    Thank you for contacting Visa Support. Your request involves a sensitive matter that requires immedi
+    ate attention from a specialist. Please contact your issuing bank directly using the number on the b
+    ack of your card for the fastest resolution. For Visa Global Assistance, call +1-800-847-2911 (avail
+    able 24/7).
+
+
+──────────────────────────────────────────────────────────────────────
+  TICKET: T003   [22:33:37]
+──────────────────────────────────────────────────────────────────────
+  Issue Text   : Getting 429 rate limit errors from the Claude API in production.
+  Domain       : ANTHROPIC  (score=0.367)
+  Request Type : login
+  Product Area : claude_api
+  Decision     : REPLY
+  Confidence   : 0.804
+
+  ► Domain Detection Reason:
+    Keyword='anthropic'(0.18), Semantic='anthropic'(0.40), Final='anthropic'
+
+  ► Classification Reason:
+    ReqType: Keyword='bug_report'(0.10), Semantic='login'(0.23), Final='login' | ProdArea: Domain bias: anthropic+api
+
+  ► Escalation Reason:
+    Sufficient corpus evidence; within auto-reply confidence threshold
+
+  ► Retrieved Source Docs:
+    • [1.119] api_access.txt — - If you hit a rate limit, the API returns HTTP 429.…
+    • [0.938] billing_usage.txt — Anthropic Claude API — Billing & Usage
+
+How Billing Works:
+- Claude API is billed per token (input t…
+    • [0.256] assessments.txt — - Do not copy code from the internet during timed assessments.…
+
+  ► Generated Response:
+    Anthropic Claude Support — Thank you for reaching out. Here's how to resolve your login issue:
+
+- If
+     you hit a rate limit, the API returns HTTP 429. Implement exponential backoff.
+
+[Sources: api_acces
+    s.txt, billing_usage.txt, assessments.txt]
+
+
+──────────────────────────────────────────────────────────────────────
+  TICKET: T004   [22:33:37]
+──────────────────────────────────────────────────────────────────────
+  Issue Text   : The coding test crashed mid-way through my assessment on HackerRank.
+  Domain       : HACKERRANK  (score=0.382)
+  Request Type : assessment_issue
+  Product Area : coding_tests
+  Decision     : REPLY
+  Confidence   : 0.960
+
+  ► Domain Detection Reason:
+    Keyword='hackerrank'(0.20), Semantic='hackerrank'(0.41), Final='hackerrank'
+
+  ► Classification Reason:
+    ReqType: Hard-rule: assessment keywords | ProdArea: Domain bias: hackerrank+coding_tests
+
+  ► Escalation Reason:
+    Sufficient corpus evidence; within auto-reply confidence threshold
+
+  ► Retrieved Source Docs:
+    • [1.205] plagiarism_policy.txt — HackerRank Plagiarism Detection Policy
+
+HackerRank uses automated plagiarism detection on all assess…
+    • [0.771] interview_platform.txt — - Candidates are NOT notified of their scores through HackerRank.…
+    • [0.747] assessments.txt — HackerRank Assessments & Coding Tests — Common Issues
+
+Test Not Loading:
+- Clear browser cache and c…
+
+  ► Generated Response:
+    HackerRank Support — Thank you for reaching out about your assessment. Here's some guidance:
+
+Using 
+    code snippets copied from external sources during a timed test.
+
+[Sources: plagiarism_policy.txt, in
+    terview_platform.txt, assessments.txt]
+
+
+──────────────────────────────────────────────────────────────────────
+  TICKET: T005   [22:33:37]
+──────────────────────────────────────────────────────────────────────
+  Issue Text   : How does GDPR compliance work with the Anthropic Claude API?
+  Domain       : ANTHROPIC  (score=0.375)
+  Request Type : policy_question
+  Product Area : claude_api
+  Decision     : REPLY
+  Confidence   : 0.976
+
+  ► Domain Detection Reason:
+    Keyword='anthropic'(0.18), Semantic='anthropic'(0.42), Final='anthropic'
+
+  ► Classification Reason:
+    ReqType: Keyword='policy_question'(0.22), Semantic='policy_question'(0.40), Final='policy_question' | ProdArea: Domain bias: anthropic+api
+
+  ► Escalation Reason:
+    Sufficient corpus evidence; within auto-reply confidence threshold
+
+  ► Retrieved Source Docs:
+    • [1.244] billing_usage.txt — Anthropic Claude API — Billing & Usage
+
+How Billing Works:
+- Claude API is billed per token (input t…
+    • [0.751] enterprise_support.txt — Anthropic Claude — Enterprise Features & Support
+
+Enterprise Plan Includes:
+- Custom rate limits tai…
+    • [0.667] safety_policy.txt — - Anthropic complies with GDPR, CCPA, and other applicable privacy regulations.…
+
+  ► Generated Response:
+    Anthropic Claude Support — Thank you for your question about our policies. Here's what our documenta
+    tion says:
+
+Claude API is billed per token (input tokens + output tokens).
+
+[Sources: billing_usage.
+    txt, enterprise_support.txt, safety_policy.txt]
+
+
+======================================================================
+  SESSION SUMMARY
+======================================================================
+  Total Tickets Processed : 5
+  Auto-Replied            : 4
+  Escalated               : 1
+  Domain Breakdown        :
+    anthropic      : 2
+    hackerrank     : 2
+    visa           : 1
+
+  Avg Confidence: 0.927
+======================================================================

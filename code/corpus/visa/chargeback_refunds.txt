@@ -1,0 +1,31 @@
+Visa Chargebacks & Refunds
+
+Requesting a Refund from a Merchant:
+- First attempt to resolve directly with the merchant (refund policies vary).
+- Keep receipts and correspondence as evidence.
+- Merchants typically process refunds within 5-10 business days.
+
+Filing a Chargeback with Your Bank:
+- If the merchant refuses or does not respond within a reasonable time, contact your issuing bank.
+- Common valid chargeback reasons: item not received, item significantly not as described, duplicate charge, unauthorized transaction.
+- Provide evidence: order confirmation, tracking info, merchant communication.
+
+Chargeback Process:
+1. Cardholder files dispute with issuing bank.
+2. Bank issues provisional credit.
+3. Merchant has opportunity to respond (rebuttal).
+4. Visa arbitrates if needed.
+5. Final decision communicated by issuing bank.
+
+Chargeback Timelines:
+- Generally must be filed within 60-120 days of the transaction date (check with your bank).
+- Resolution takes 30-90 days depending on complexity.
+
+Friendly Fraud Warning:
+- Filing false chargebacks (disputing legitimate transactions) is considered fraud.
+- Banks track chargeback history; excessive disputes may result in account closure.
+
+Visa Purchase Protection:
+- Some Visa Signature and Infinite cards include purchase protection.
+- Covers eligible items against theft or damage for a limited time after purchase.
+- File claims through your card's benefit administrator, not Visa directly.

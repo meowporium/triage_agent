@@ -1,0 +1,24 @@
+HackerRank Billing & Subscription Plans
+
+HackerRank for Developers (Free Plan):
+- Access to practice problems, contests, and leaderboards at no cost.
+- No credit card required.
+
+HackerRank for Work (Recruiter Plans):
+- Teams and Enterprise plans are billed annually or monthly.
+- Invoices are sent to the billing email on file.
+- Plan details and seat counts are managed by the account admin.
+
+Billing Issues:
+- If you were charged incorrectly, contact billing@hackerrank.com with your invoice number.
+- Refund requests are evaluated on a case-by-case basis and processed within 7-10 business days.
+- Subscription cancellations must be made before the next renewal date to avoid being charged.
+
+Upgrading / Downgrading:
+- Plan upgrades take effect immediately.
+- Downgrades take effect at the end of the current billing period.
+- Seats cannot be partially refunded mid-cycle.
+
+Tax and Invoices:
+- HackerRank is registered for GST/VAT in applicable regions.
+- Request a custom invoice or PO-based billing through your account manager.

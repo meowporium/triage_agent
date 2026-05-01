@@ -1,0 +1,28 @@
+Anthropic Claude API — Access & Authentication
+
+Getting an API Key:
+- Sign up at https://console.anthropic.com
+- Navigate to Account Settings > API Keys > Create Key.
+- API keys are shown only once at creation. Store them securely.
+- Do not share API keys publicly or commit them to version control.
+
+API Key Rotation:
+- If you suspect your key is compromised, immediately go to the console and revoke it, then generate a new one.
+- There is no automatic rotation. You must manually rotate keys.
+
+Rate Limits:
+- Rate limits vary by tier (Free, Build, Scale, Custom Enterprise).
+- Limits are measured in Requests Per Minute (RPM) and Tokens Per Minute (TPM).
+- If you hit a rate limit, the API returns HTTP 429. Implement exponential backoff.
+- To increase rate limits, upgrade your plan or contact sales@anthropic.com for Enterprise.
+
+Authentication:
+- Include your API key in every request header: x-api-key: YOUR_API_KEY
+- Also set: anthropic-version: 2023-06-01
+- Requests without a valid API key return HTTP 401.
+
+Account Tiers:
+- Free Tier: limited RPM and TPM, access to Claude Haiku.
+- Build Tier: increased limits, access to Sonnet and Opus.
+- Scale Tier: high limits for production workloads.
+- Enterprise: custom limits, SLA, dedicated support.

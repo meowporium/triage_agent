@@ -1,0 +1,6 @@
+ticket_id,issue
+T001,I cannot log into my HackerRank account. Password reset email never received.
+T002,My Visa card was stolen and someone made unauthorized transactions.
+T003,Getting 429 rate limit errors from the Claude API in production.
+T004,The coding test crashed mid-way through my assessment on HackerRank.
+T005,How does GDPR compliance work with the Anthropic Claude API?

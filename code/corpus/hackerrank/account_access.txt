@@ -1,0 +1,19 @@
+HackerRank Account Access & Login Issues
+
+If you cannot log in to your HackerRank account, follow these steps:
+
+1. Password Reset: Visit https://www.hackerrank.com/forgot_password and enter your registered email. You will receive a reset link within 5 minutes.
+
+2. Account Locked: Accounts are temporarily locked after 5 failed login attempts. Wait 30 minutes before retrying or use the password reset flow.
+
+3. SSO / Company Login: If your organization uses SSO, contact your HR or IT admin. HackerRank does not control SSO configurations on the company side.
+
+4. Email Not Recognized: If your email is not found, you may have registered with a different email address or via a social login (Google/LinkedIn/GitHub).
+
+5. Two-Factor Authentication (2FA): If you lost access to your 2FA device, go to Settings > Security > Disable 2FA and follow the verification steps.
+
+6. Account Suspension: If your account was suspended for policy violations, you will receive an email notification. Appeals can be submitted via the support form.
+
+7. Google / GitHub Login: If you signed up via Google or GitHub, use the corresponding social login button on the login page. You cannot set a password for social-auth accounts without first linking an email.
+
+Contact support at support@hackerrank.com if none of the above resolves your issue.

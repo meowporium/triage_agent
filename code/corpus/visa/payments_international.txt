@@ -1,0 +1,25 @@
+Visa International Payments & Foreign Transactions
+
+Using Visa Abroad:
+- Visa is accepted at over 80 million merchant locations in 200+ countries.
+- Inform your bank before traveling to prevent fraud blocks on international use.
+- Some banks let you set travel notifications via their mobile app.
+
+Foreign Transaction Fees:
+- Visa charges a 1% currency conversion fee on international transactions.
+- Your bank may add an additional foreign transaction fee (typically 1-3%).
+- Some Visa cards (e.g., Visa Signature, certain travel cards) waive these fees.
+- Check your cardholder agreement for your specific fee structure.
+
+Currency Conversion:
+- Visa uses its own exchange rate, updated daily.
+- At some merchants, you may be offered Dynamic Currency Conversion (DCC) — converting the bill to your home currency at the point of sale. This often has worse rates; choose to pay in local currency when possible.
+
+Cross-Border E-Commerce:
+- Online purchases in a foreign currency are processed at Visa's exchange rate on the settlement date.
+- 3D Secure (Verified by Visa) may be required for high-value international purchases.
+
+Visa Secure (Verified by Visa / 3D Secure):
+- An additional authentication step for online purchases.
+- You may receive an OTP or be redirected to your bank's authentication page.
+- If 3D Secure fails, contact your bank — do not retry more than 3 times to avoid a fraud lock.

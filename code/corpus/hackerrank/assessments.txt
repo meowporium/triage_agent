@@ -1,0 +1,33 @@
+HackerRank Assessments & Coding Tests — Common Issues
+
+Test Not Loading:
+- Clear browser cache and cookies.
+- Use a supported browser: Chrome 90+, Firefox 88+, Edge 90+.
+- Disable browser extensions, especially ad-blockers.
+- Ensure your internet connection is stable (minimum 5 Mbps).
+
+Wrong Answer / Compilation Error:
+- Read the problem statement carefully including edge cases.
+- Check for trailing whitespace or extra newlines in output.
+- Verify you are using the correct language version specified in the test.
+- Use the custom input/output feature to debug locally before submitting.
+
+Test Time Expiry:
+- Assessments have strict time limits. Once started, the timer cannot be paused.
+- If you experienced a technical disruption (power outage, browser crash), contact the recruiter immediately with evidence (screenshots, timestamps).
+- HackerRank support cannot extend test timers; only the recruiter/company can do so.
+
+Proctoring & Camera Issues:
+- HackerRank Proctoring requires camera and microphone access. Grant permissions when prompted.
+- Ensure your face is clearly visible and well-lit during the entire session.
+- Do not open other browser tabs or applications during the test — this triggers plagiarism flags.
+- Multiple submission attempts from different accounts may result in disqualification.
+
+Plagiarism Policy:
+- All submissions are scanned for code similarity.
+- If flagged, the recruiter is notified. HackerRank does not directly penalize candidates; the hiring company makes the final decision.
+- Do not copy code from the internet during timed assessments.
+
+Submitting After the Deadline:
+- Late submissions are not accepted. The system closes the test automatically at the deadline.
+- Contact the recruiter if you believe there was a technical issue preventing submission.

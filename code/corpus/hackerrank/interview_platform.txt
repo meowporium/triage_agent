@@ -1,0 +1,19 @@
+HackerRank Interview Platform (CodePair & Video)
+
+Starting an Interview Session:
+- Interviewers can create a session from the Interviews tab on the dashboard.
+- Share the unique link with the candidate. No account is required for candidates.
+- The collaborative code editor supports 40+ programming languages.
+
+Technical Issues During Interview:
+- If the code editor freezes, refresh the page — your code is auto-saved every 30 seconds.
+- Video/audio issues: ensure camera and microphone permissions are granted in browser settings.
+- If a candidate cannot join, resend the invite link and verify there are no firewall restrictions (ports 80, 443, 3478 must be open).
+
+Recording Interviews:
+- Session recording is available on Team and Enterprise plans.
+- Recordings are stored for 90 days and can be downloaded by the interviewer.
+
+Candidate Feedback:
+- Interviewers can add notes, ratings, and scorecards after the session.
+- Candidates are NOT notified of their scores through HackerRank.

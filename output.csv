@@ -1,0 +1,22 @@
+ticket_id,domain,request_type,product_area,decision,confidence,source_docs,response
+T001,hackerrank,login,auth,reply,0.9357,account_access.txt; assessments.txt; plagiarism_policy.txt,"HackerRank Support — Thank you for reaching out. Here's how to resolve your login issue:
+
+1. Password Reset 2. Account Locked 3. Password reset email never received
+
+[Sources: account_access.txt, assessments.txt, plagiarism_policy.txt]"
+T002,visa,fraud,security,escalate,0.9609,fraud_disputes.txt; card_issues.txt; payments_international.txt,"Thank you for contacting Visa Support. Your request involves a sensitive matter that requires immediate attention from a specialist. Please contact your issuing bank directly using the number on the back of your card for the fastest resolution. For Visa Global Assistance, call +1-800-847-2911 (available 24/7)."
+T003,anthropic,login,claude_api,reply,0.8045,api_access.txt; billing_usage.txt; assessments.txt,"Anthropic Claude Support — Thank you for reaching out. Here's how to resolve your login issue:
+
+- If you hit a rate limit, the API returns HTTP 429. Implement exponential backoff.
+
+[Sources: api_access.txt, billing_usage.txt, assessments.txt]"
+T004,hackerrank,assessment_issue,coding_tests,reply,0.9597,plagiarism_policy.txt; interview_platform.txt; assessments.txt,"HackerRank Support — Thank you for reaching out about your assessment. Here's some guidance:
+
+Using code snippets copied from external sources during a timed test.
+
+[Sources: plagiarism_policy.txt, interview_platform.txt, assessments.txt]"
+T005,anthropic,policy_question,claude_api,reply,0.9764,billing_usage.txt; enterprise_support.txt; safety_policy.txt,"Anthropic Claude Support — Thank you for your question about our policies. Here's what our documentation says:
+
+Claude API is billed per token (input tokens + output tokens).
+
+[Sources: billing_usage.txt, enterprise_support.txt, safety_policy.txt]"

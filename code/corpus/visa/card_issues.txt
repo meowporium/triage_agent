@@ -1,0 +1,25 @@
+Visa Card Issues — Declined Transactions & Blocked Cards
+
+Why Your Card May Be Declined:
+1. Insufficient funds or credit limit exceeded.
+2. Card flagged for suspicious activity by your issuing bank.
+3. Incorrect PIN entered 3+ times (card may be blocked at ATM).
+4. International transaction restrictions (contact your bank to enable).
+5. Merchant does not accept Visa (rare, but possible).
+6. Card is expired — check the expiry date on the front.
+7. The billing address entered online does not match your bank's records (AVS mismatch).
+
+What to Do:
+- Contact your issuing bank (the bank that gave you the card) immediately.
+- Visa does not directly manage individual cardholder accounts — only your bank can unblock your card.
+- The customer service number is on the back of your card or your bank's website.
+
+Contactless Payment Issues:
+- Ensure the terminal has the contactless symbol (Wi-Fi icon).
+- Tap the card firmly — hold for 1-2 seconds.
+- Some banks require contactless to be activated via their app or by making a chip payment first.
+- Contactless limits vary by country and bank.
+
+ATM Issues:
+- If your card is retained by an ATM, contact your bank immediately.
+- Visa's global ATM locator: https://www.visa.com/atmlocator

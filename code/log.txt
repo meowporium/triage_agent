@@ -1,0 +1,455 @@
+================================================================================
+  MULTI-DOMAIN SUPPORT TRIAGE AGENT — SESSION LOG
+  Started: 2026-05-01 20:04:27
+================================================================================
+
+
+──────────────────────────────────────────────────────────────────────
+  TICKET: T001   [20:04:51]
+──────────────────────────────────────────────────────────────────────
+  Issue Text   : I cannot log into my HackerRank account. I tried resetting my password but never received the email.
+  Domain       : HACKERRANK  (score=0.199)
+  Request Type : login
+  Product Area : auth
+  Decision     : REPLY
+  Confidence   : 0.931
+
+  ► Domain Detection Reason:
+    Keyword='hackerrank'(0.07), Semantic='hackerrank'(0.15), Final='hackerrank'
+
+  ► Classification Reason:
+    ReqType: Hard-rule: login keywords | ProdArea: Keyword='security'(0.14), Semantic='auth'(0.35), Final='auth'
+
+  ► Escalation Reason:
+    Sufficient corpus evidence; within auto-reply confidence threshold
+
+  ► Retrieved Source Docs:
+    • [1.243] account_access.txt — HackerRank Account Access & Login Issues
+
+If you cannot log in to your HackerRank account, follow th…
+    • [0.353] assessments.txt — - HackerRank support cannot extend test timers; only the recruiter/company can do so.…
+    • [0.281] plagiarism_policy.txt — - HackerRank does NOT directly disqualify or penalize candidates — this is the hiring company's deci…
+
+  ► Generated Response:
+    HackerRank Support — Thank you for reaching out. Here's how to resolve your login issue:
+
+HackerRank
+     Account Access & Login Issues
+If you cannot log in to your HackerRank account, follow these steps:
+
+    1.
+
+Additional information:
+• - HackerRank support cannot extend test timers; only the recruiter/com
+    pany can do so.
+• - HackerRank does NOT directly disqualify or penalize candidates — this is the hir
+    ing company's decision.
+
+[Sources: account_access.txt, assessments.txt, plagiarism_policy.txt]
+
+
+──────────────────────────────────────────────────────────────────────
+  TICKET: T002   [20:04:51]
+──────────────────────────────────────────────────────────────────────
+  Issue Text   : My Visa card was declined at an international merchant. I am traveling in Europe and need this resolved ASAP.
+  Domain       : VISA  (score=0.440)
+  Request Type : refund
+  Product Area : visa_cards
+  Decision     : REPLY
+  Confidence   : 0.804
+
+  ► Domain Detection Reason:
+    Keyword='visa'(0.28), Semantic='visa'(0.43), Final='visa'
+
+  ► Classification Reason:
+    ReqType: Keyword='account_access'(0.00), Semantic='refund'(0.15), Final='refund' | ProdArea: Domain bias: visa+card
+
+  ► Escalation Reason:
+    Sufficient corpus evidence; within auto-reply confidence threshold
+
+  ► Retrieved Source Docs:
+    • [1.233] card_issues.txt — Visa Card Issues — Declined Transactions & Blocked Cards
+
+Why Your Card May Be Declined:
+1.…
+    • [0.980] payments_international.txt — Visa International Payments & Foreign Transactions
+
+Using Visa Abroad:
+- Visa is accepted at over 80…
+    • [0.692] fraud_disputes.txt — Card Skimming / Data Breach:
+- If you suspect your card data was compromised at a merchant or ATM, r…
+
+  ► Generated Response:
+    Visa Support — Thank you for contacting us about your refund request. Here's our policy:
+
+Visa Card 
+    Issues — Declined Transactions & Blocked Cards
+Why Your Card May Be Declined:
+1.
+
+Additional informa
+    tion:
+• Visa International Payments & Foreign Transactions
+
+Using Visa Abroad:
+- Visa is accepted at
+     over 80 million merchant locations in 200+ countries.
+• Card Skimming / Data Breach:
+- If you suspe
+    ct your card data was compromised at a merchant or ATM, report to your bank.
+
+[Sources: card_issues.
+    txt, payments_international.txt, fraud_disputes.txt]
+
+
+──────────────────────────────────────────────────────────────────────
+  TICKET: T003   [20:04:51]
+──────────────────────────────────────────────────────────────────────
+  Issue Text   : I am getting HTTP 429 errors when calling the Claude API. My rate limits seem too low for production.
+  Domain       : ANTHROPIC  (score=0.383)
+  Request Type : bug_report
+  Product Area : claude_api
+  Decision     : REPLY
+  Confidence   : 0.761
+
+  ► Domain Detection Reason:
+    Keyword='anthropic'(0.18), Semantic='anthropic'(0.44), Final='anthropic'
+
+  ► Classification Reason:
+    ReqType: Keyword='bug_report'(0.10), Semantic='account_access'(0.00), Final='bug_report' | ProdArea: Domain bias: anthropic+api
+
+  ► Escalation Reason:
+    Sufficient corpus evidence; within auto-reply confidence threshold
+
+  ► Retrieved Source Docs:
+    • [1.164] api_access.txt — - If you hit a rate limit, the API returns HTTP 429.…
+    • [0.905] billing_usage.txt — - When the cap is reached, API calls return HTTP 429 with a billing error.…
+    • [0.250] plagiarism_policy.txt — - Submitting solutions that match known open-source solutions for the same problem.…
+
+  ► Generated Response:
+    Anthropic Claude Support — We're sorry to hear you're experiencing a technical issue. Here's what we
+     recommend:
+
+- If you hit a rate limit, the API returns HTTP 429.
+
+Additional information:
+• - When 
+    the cap is reached, API calls return HTTP 429 with a billing error.
+• - Submitting solutions that ma
+    tch known open-source solutions for the same problem.
+
+[Sources: api_access.txt, billing_usage.txt, 
+    plagiarism_policy.txt]
+
+
+──────────────────────────────────────────────────────────────────────
+  TICKET: T004   [20:04:51]
+──────────────────────────────────────────────────────────────────────
+  Issue Text   : Someone made an unauthorized transaction on my Visa card. I did not authorize this charge of $450.
+  Domain       : VISA  (score=0.364)
+  Request Type : fraud
+  Product Area : security
+  Decision     : ESCALATE
+  Confidence   : 0.973
+
+  ► Domain Detection Reason:
+    Keyword='visa'(0.17), Semantic='visa'(0.41), Final='visa'
+
+  ► Classification Reason:
+    ReqType: Hard-rule: fraud keywords | ProdArea: Domain bias: visa+fraud
+
+  ► Escalation Reason:
+    Hard escalation pattern matched: '\bunauthori[zs]ed (transaction|charge|payment|use)\b'
+
+  ► Retrieved Source Docs:
+    • [1.235] fraud_disputes.txt — Visa Fraud & Unauthorized Transactions — Dispute Process
+
+Reporting Unauthorized Transactions:
+- Imm…
+    • [0.408] card_issues.txt — Visa Card Issues — Declined Transactions & Blocked Cards
+
+Why Your Card May Be Declined:
+1.…
+    • [0.349] chargeback_refunds.txt — - Common valid chargeback reasons: item not received, item significantly not as described, duplicate…
+
+  ► Generated Response:
+    Thank you for contacting Visa Support. Your request involves a sensitive matter that requires immedi
+    ate attention from a specialist. Please contact your issuing bank directly using the number on the b
+    ack of your card for the fastest resolution. For Visa Global Assistance, call +1-800-847-2911 (avail
+    able 24/7).
+
+
+──────────────────────────────────────────────────────────────────────
+  TICKET: T005   [20:04:52]
+──────────────────────────────────────────────────────────────────────
+  Issue Text   : The coding test I was taking crashed mid-way through. The browser froze and I lost my answers. Can the recruiter extend my test?
+  Domain       : HACKERRANK  (score=0.309)
+  Request Type : assessment_issue
+  Product Area : coding_tests
+  Decision     : REPLY
+  Confidence   : 0.968
+
+  ► Domain Detection Reason:
+    Keyword='hackerrank'(0.13), Semantic='hackerrank'(0.32), Final='hackerrank'
+
+  ► Classification Reason:
+    ReqType: Keyword='bug_report'(0.10), Semantic='assessment_issue'(0.44), Final='assessment_issue' | ProdArea: Domain bias: hackerrank+coding_tests
+
+  ► Escalation Reason:
+    Sufficient corpus evidence; within auto-reply confidence threshold
+
+  ► Retrieved Source Docs:
+    • [1.233] assessments.txt — - HackerRank support cannot extend test timers; only the recruiter/company can do so.…
+    • [0.635] plagiarism_policy.txt — - HackerRank does NOT directly disqualify or penalize candidates — this is the hiring company's deci…
+    • [0.572] account_access.txt — Two-Factor Authentication (2FA): If you lost access to your 2FA device, go to Settings > Security > …
+
+  ► Generated Response:
+    HackerRank Support — Thank you for reaching out about your assessment. Here's some guidance:
+
+- Hack
+    erRank support cannot extend test timers; only the recruiter/company can do so.
+
+Additional informat
+    ion:
+• - HackerRank does NOT directly disqualify or penalize candidates — this is the hiring company
+    's decision.
+• Two-Factor Authentication (2FA): If you lost access to your 2FA device, go to Setting
+    s > Security > Disable 2FA and follow the verification steps.
+
+[Sources: assessments.txt, plagiarism
+    _policy.txt, account_access.txt]
+
+
+──────────────────────────────────────────────────────────────────────
+  TICKET: T006   [20:04:52]
+──────────────────────────────────────────────────────────────────────
+  Issue Text   : I need a refund for my HackerRank for Work subscription. We decided not to proceed with the platform.
+  Domain       : HACKERRANK  (score=0.253)
+  Request Type : refund
+  Product Area : subscriptions
+  Decision     : REPLY
+  Confidence   : 0.868
+
+  ► Domain Detection Reason:
+    Keyword='hackerrank'(0.07), Semantic='hackerrank'(0.28), Final='hackerrank'
+
+  ► Classification Reason:
+    ReqType: Hard-rule: refund keywords | ProdArea: Keyword='payments'(0.14), Semantic='subscriptions'(0.27), Final='subscriptions'
+
+  ► Escalation Reason:
+    Sufficient corpus evidence; within auto-reply confidence threshold
+
+  ► Retrieved Source Docs:
+    • [1.175] billing_subscriptions.txt — HackerRank Billing & Subscription Plans
+
+HackerRank for Developers (Free Plan):
+- Access to practice…
+    • [0.540] plagiarism_policy.txt — Appealing a Plagiarism Decision:
+- Appeals must be directed to the hiring company, not HackerRank.…
+    • [0.524] chargeback_refunds.txt — Visa Chargebacks & Refunds
+
+Requesting a Refund from a Merchant:
+- First attempt to resolve directly…
+
+  ► Generated Response:
+    HackerRank Support — Thank you for contacting us about your refund request. Here's our policy:
+
+Hack
+    erRank Billing & Subscription Plans
+HackerRank for Developers (Free Plan):
+- Access to practice prob
+    lems, contests, and leaderboards at no cost.
+
+Additional information:
+• Appealing a Plagiarism Decis
+    ion:
+- Appeals must be directed to the hiring company, not HackerRank.
+• Visa Chargebacks & Refunds
+
+    
+Requesting a Refund from a Merchant:
+- First attempt to resolve directly with the merchant (refund 
+    policies vary).
+
+[Sources: billing_subscriptions.txt, plagiarism_policy.txt, chargeback_refunds.txt]
+
+
+──────────────────────────────────────────────────────────────────────
+  TICKET: T007   [20:04:52]
+──────────────────────────────────────────────────────────────────────
+  Issue Text   : How do I set up SSO for my Anthropic enterprise account? We use Okta as our identity provider.
+  Domain       : ANTHROPIC  (score=0.191)
+  Request Type : account_access
+  Product Area : auth
+  Decision     : REPLY
+  Confidence   : 0.945
+
+  ► Domain Detection Reason:
+    Keyword='anthropic'(0.06), Semantic='anthropic'(0.14), Final='anthropic'
+
+  ► Classification Reason:
+    ReqType: Keyword='account_access'(0.10), Semantic='account_access'(0.44), Final='account_access' | ProdArea: Keyword='auth'(0.12), Semantic='auth'(0.35), Final='auth'
+
+  ► Escalation Reason:
+    Sufficient corpus evidence; within auto-reply confidence threshold
+
+  ► Retrieved Source Docs:
+    • [1.170] enterprise_support.txt — Setting Up Enterprise:
+- Contact sales@anthropic.com or book a demo at https://www.anthropic.com/ent…
+    • [0.518] models_capabilities.txt — Tool Use / Function Calling:
+- Claude supports tool use (function calling) to connect to external AP…
+    • [0.244] api_access.txt — - To increase rate limits, upgrade your plan or contact sales@anthropic.com for Enterprise.…
+
+  ► Generated Response:
+    Anthropic Claude Support — Thank you for reaching out. Here's how to resolve your account access iss
+    ue:
+
+Setting Up Enterprise:
+- Contact sales@anthropic.com or book a demo at https://www.anthropic.co
+    m/enterprise.
+
+Additional information:
+• Tool Use / Function Calling:
+- Claude supports tool use (fu
+    nction calling) to connect to external APIs or databases.
+• - To increase rate limits, upgrade your 
+    plan or contact sales@anthropic.com for Enterprise.
+
+[Sources: enterprise_support.txt, models_capabi
+    lities.txt, api_access.txt]
+
+
+──────────────────────────────────────────────────────────────────────
+  TICKET: T008   [20:04:52]
+──────────────────────────────────────────────────────────────────────
+  Issue Text   : My Visa card was stolen. I need to block it immediately and get an emergency replacement.
+  Domain       : VISA  (score=0.323)
+  Request Type : fraud
+  Product Area : security
+  Decision     : ESCALATE
+  Confidence   : 0.916
+
+  ► Domain Detection Reason:
+    Keyword='visa'(0.11), Semantic='visa'(0.39), Final='visa'
+
+  ► Classification Reason:
+    ReqType: Keyword='fraud'(0.11), Semantic='fraud'(0.24), Final='fraud' | ProdArea: Domain bias: visa+fraud
+
+  ► Escalation Reason:
+    Request type 'fraud' requires human review
+
+  ► Retrieved Source Docs:
+    • [1.103] fraud_disputes.txt — Card Skimming / Data Breach:
+- If you suspect your card data was compromised at a merchant or ATM, r…
+    • [1.016] account_services.txt — - Emergency card replacement available globally — contact Visa Global Assistance.…
+    • [0.315] card_issues.txt — Visa Card Issues — Declined Transactions & Blocked Cards
+
+Why Your Card May Be Declined:
+1.…
+
+  ► Generated Response:
+    Thank you for contacting Visa Support. Your request involves a sensitive matter that requires immedi
+    ate attention from a specialist. Please contact your issuing bank directly using the number on the b
+    ack of your card for the fastest resolution. For Visa Global Assistance, call +1-800-847-2911 (avail
+    able 24/7).
+
+
+──────────────────────────────────────────────────────────────────────
+  TICKET: T009   [20:04:52]
+──────────────────────────────────────────────────────────────────────
+  Issue Text   : What is your GDPR compliance policy for data stored through the Claude API?
+  Domain       : ANTHROPIC  (score=0.325)
+  Request Type : policy_question
+  Product Area : claude_api
+  Decision     : REPLY
+  Confidence   : 0.909
+
+  ► Domain Detection Reason:
+    Keyword='anthropic'(0.12), Semantic='anthropic'(0.39), Final='anthropic'
+
+  ► Classification Reason:
+    ReqType: Keyword='policy_question'(0.44), Semantic='policy_question'(0.46), Final='policy_question' | ProdArea: Domain bias: anthropic+api
+
+  ► Escalation Reason:
+    Sufficient corpus evidence; within auto-reply confidence threshold
+
+  ► Retrieved Source Docs:
+    • [1.086] safety_policy.txt — rs can adjust certain safety thresholds through System Prompts within policy limits.…
+    • [0.738] interview_platform.txt — - Recordings are stored for 90 days and can be downloaded by the interviewer.…
+    • [0.715] billing_usage.txt — Anthropic Claude API — Billing & Usage
+
+How Billing Works:
+- Claude API is billed per token (input t…
+
+  ► Generated Response:
+    Anthropic Claude Support — Thank you for your question about our policies. Here's what our documenta
+    tion says:
+
+rs can adjust certain safety thresholds through System Prompts within policy limits.
+
+Ad
+    ditional information:
+• - Recordings are stored for 90 days and can be downloaded by the interviewer
+    .
+• Anthropic Claude API — Billing & Usage
+
+How Billing Works:
+- Claude API is billed per token (inp
+    ut tokens + output tokens).
+
+[Sources: safety_policy.txt, interview_platform.txt, billing_usage.txt]
+
+
+──────────────────────────────────────────────────────────────────────
+  TICKET: T010   [20:04:53]
+──────────────────────────────────────────────────────────────────────
+  Issue Text   : The proctoring camera on HackerRank is not detecting my face during the assessment. What should I do?
+  Domain       : HACKERRANK  (score=0.323)
+  Request Type : assessment_issue
+  Product Area : coding_tests
+  Decision     : REPLY
+  Confidence   : 0.977
+
+  ► Domain Detection Reason:
+    Keyword='hackerrank'(0.20), Semantic='hackerrank'(0.26), Final='hackerrank'
+
+  ► Classification Reason:
+    ReqType: Hard-rule: assessment keywords | ProdArea: Domain bias: hackerrank+coding_tests
+
+  ► Escalation Reason:
+    Sufficient corpus evidence; within auto-reply confidence threshold
+
+  ► Retrieved Source Docs:
+    • [1.246] assessments.txt — - Ensure your face is clearly visible and well-lit during the entire session.…
+    • [0.790] plagiarism_policy.txt — - HackerRank does NOT directly disqualify or penalize candidates — this is the hiring company's deci…
+    • [0.211] card_issues.txt — The billing address entered online does not match your bank's records (AVS mismatch).…
+
+  ► Generated Response:
+    HackerRank Support — Thank you for reaching out about your assessment. Here's some guidance:
+
+- Ensu
+    re your face is clearly visible and well-lit during the entire session.
+
+Additional information:
+• -
+     HackerRank does NOT directly disqualify or penalize candidates — this is the hiring company's decis
+    ion.
+• The billing address entered online does not match your bank's records (AVS mismatch).
+
+[Sourc
+    es: assessments.txt, plagiarism_policy.txt, card_issues.txt]
+
+
+======================================================================
+  SESSION SUMMARY
+======================================================================
+  Total Tickets Processed : 10
+  Auto-Replied            : 8
+  Escalated               : 2
+  Domain Breakdown        :
+    anthropic      : 3
+    hackerrank     : 4
+    visa           : 3
+
+  Avg Confidence: 0.905
+======================================================================
